@@ -1,0 +1,8 @@
+node_modules/
+.env
+uploads/
+__pycache__/
+*.pt
+*.pth
+backend/clip_crime_classifier1.pt
+dataset/
