@@ -6,3 +6,5 @@ __pycache__/
 *.pth
 backend/clip_crime_classifier1.pt
 dataset/
+backend/frames/
+.vscode/
